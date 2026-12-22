@@ -1,0 +1,6 @@
+{
+    "prompt": "¿Necesitas enviar un paquete? (Escribe sí o no): ",
+    "yes_msg": "¡Podemos ayudarte a enviar ese paquete!",
+    "no_msg": "Por favor, vuelve cuando necesites enviar un paquete. Gracias.",
+    "affirmatives": ["sí", "si", "s"]
+}

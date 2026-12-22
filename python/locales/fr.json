@@ -1,0 +1,6 @@
+{
+    "prompt": "Avez-vous besoin d'expédier un colis ? (Entrez oui ou non) : ",
+    "yes_msg": "Nous pouvons vous aider à expédier ce colis !",
+    "no_msg": "Revenez quand vous aurez besoin d'expédier un colis. Merci.",
+    "affirmatives": ["oui", "o"]
+}
